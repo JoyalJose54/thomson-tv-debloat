@@ -1,0 +1,7 @@
+# Never commit apps, firmware, logs or ADB keys
+*.apk
+*.img
+*.zip
+*.log
+adbkey
+adbkey.pub

@@ -1,0 +1,65 @@
+{
+  "testedRom": "CV960XH_A50",
+  "newLauncher": {
+    "name": "LTvLauncher",
+    "id": "com.leanbitlab.ltvL",
+    "activity": "com.leanbitlab.ltvL/.MainActivity",
+    "url": "https://github.com/LeanBitLab/LtvLauncher/releases"
+  },
+  "stockLauncher": {
+    "name": "Thomson home screen",
+    "id": "cn.cultraview.launcher.technical.amlogaic950X.cetus1a",
+    "activity": "cn.cultraview.launcher.technical.amlogaic950X.cetus1a/com.cultraview.launcher.technical.open.ui.WelcomeActivity"
+  },
+  "packages": [
+    {
+      "id": "com.ad.socketserver",
+      "name": "ad.socketserver",
+      "about": "Probably ad-related, going by its name. Installed by the stock launcher.",
+      "youLose": "Nothing noticed in testing",
+      "optional": false
+    },
+    {
+      "id": "com.zeasn.services.general",
+      "name": "Zeasn general service",
+      "about": "Background service that starts with the TV and can install or delete apps.",
+      "youLose": "Possibly some features of the Zeasn store",
+      "optional": false
+    },
+    {
+      "id": "cn.zeasn.cultraview950x.vstoresubclient.cetus1a",
+      "name": "Zeasn app store",
+      "about": "Third-party app store that can install apps.",
+      "youLose": "That store. Google Play is not affected",
+      "optional": false
+    },
+    {
+      "id": "com.google.android.googlequicksearchbox",
+      "name": "Google Search",
+      "about": "Google app and voice search.",
+      "youLose": "Google and voice search",
+      "optional": false
+    },
+    {
+      "id": "com.android.soundrecorder",
+      "name": "Sound Recorder",
+      "about": "Basic sound recorder.",
+      "youLose": "Sound recording",
+      "optional": false
+    },
+    {
+      "id": "com.android.dreams.phototable",
+      "name": "Photo Table",
+      "about": "Photo screensaver.",
+      "youLose": "That screensaver",
+      "optional": false
+    },
+    {
+      "id": "com.netflix.mediaclient",
+      "name": "Netflix",
+      "about": "Built-in Netflix app.",
+      "youLose": "Netflix, and probably the Netflix button on the remote",
+      "optional": true
+    }
+  ]
+}
