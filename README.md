@@ -4,6 +4,10 @@ Disable bloatware and replace the ad-filled home screen on a Thomson Android TV,
 
 > **Tested on one TV only.** The scripts stop on other ROMs unless you use `-Force`. Use this at your own risk. This project is not affiliated with Thomson, Cultraview, Zeasn, Google or Netflix.
 
+![Before: the Thomson home screen behind the About window. After: LTvLauncher showing only installed apps.](images/before-after.png)
+
+*Before: the stock home screen, partly covered by the About window, with location details hidden. After: LTvLauncher, with VLC and Netflix also removed.*
+
 ## Tested on
 
 | | |
